@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Salon chat demo</title>
+    <style>
+        #chat-widget {
+            position: fixed;
+            right: 16px;
+            bottom: 16px;
+            text-align: right;
+        }
+
+        #chat-window {
+            box-sizing: border-box;
+            width: min(360px, calc(100vw - 32px));
+            margin-bottom: 10px;
+            padding: 18px;
+            background: #faf7f4;
+            border: 1px solid #e4d8cf;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgb(27 27 27 / 12%);
+            text-align: left;
+        }
+
+        #chat-title {
+            margin: 0px;
+            font: 600 30px "Cormorant Garamond", Georgia, serif;
+        }
+
+        #chat-messages {
+            height: min(210px, 40vh);
+            overflow-y: auto;
+        }
+
+        #chat-messages a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        #chat-form {
+            display: flex;
+            gap: 8px;
+        }
+
+        #chat-input {
+            flex: 1;
+            min-width: 0;
+            padding: 10px 12px;
+            border: 1px solid #cbbdb2;
+            border-radius: 999px;
+            font: inherit;
+        }
+
+        #chat-widget button {
+            padding: 10px 16px;
+            border: 0px;
+            border-radius: 999px;
+            background: #1b1b1b;
+            color: #faf7f4;
+            font: inherit;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="chat-widget">
+        <section id="chat-window" aria-labelledby="chat-title" hidden>
+            <h2 id="chat-title">Kat Edit</h2>
+
+            <div id="chat-messages" role="log" aria-label="Spravy">
+                <p>Dobry den! Ako vam mozem dnes pomoct ?</p>
+            </div>
+
+            <form id="chat-form">
+                <input id="chat-input" type="text"
+                       placeholder="Napiste spravu..."
+                       aria-label="Sprava" required>
+                <button type="submit">Odoslat</button>
+            </form>
+        </section>
+        <button id="chat-toggle" type="button"
+                aria-controls="chat-window" aria-expanded="false">
+            Chat
+        </button>
+    </div>
+
+    <script>
+        const chatToggle = document.getElementById("chat-toggle");
+        const chatWindow = document.getElementById("chat-window");
+
+        chatToggle.addEventListener("click", () => {
+            chatWindow.hidden = !chatWindow.hidden;
+            chatToggle.setAttribute("aria-expanded", String(!chatWindow.hidden));
+        });
+
+        const chatForm = document.getElementById("chat-form");
+        const chatInput = document.getElementById("chat-input");
+        const chatMessages = document.getElementById("chat-messages");
+
+        chatForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const message = chatInput.value.trim();
+            if (!message) return;
+
+            const userMessage = document.createElement("p");
+            userMessage.textContent = `Vy: ${message}`;
+
+            const reply = document.createElement("p");
+
+            if (/lash\s+lifting/i.test(message)) {
+            const link = document.createElement("a");
+            link.href = "https://chat.katedit.sk/sluzby#lash-lifting";
+            link.textContent = "Lash lifting – viac a cena";
+            reply.append("Kat Edit: Podrobnosti a cenu nájdete tu: ", link);
+            } else {
+            reply.textContent = "Kat Edit: Skúste sa ma opýtať na lash lifting.";
+            }
+
+            chatMessages.append(userMessage, reply);
+            chatInput.value = "";
+            chatInput.focus();
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        });
+    </script>
+</body>
+</html>
