@@ -13,6 +13,7 @@ class OpenAIChatClient:
         response = self.client.responses.create(
             model=self.model,
             instructions=self.instructions,
+            reasoning={"effort": "none"},
             input=[*self.history, user_message],
         )
 
