@@ -5,16 +5,22 @@ from openai import OpenAI
 
 from openai_chat_client import OpenAIChatClient
 
+from knowledge_base import KnowledgeBase
+
 load_dotenv()
 
 client = OpenAI()
 
-knowledge_path = Path(__file__).with_name("knowledge_base.json")
+# Before creating chat_client:
+knowledge_base = KnowledgeBase()
+contact = knowledge_base.contact
+salon_data = knowledge_base.as_prompt_text()
 
-with knowledge_path.open(encoding="utf-8") as file:
-    knowledge_base = json.load(file)
-
-salon_data = json.dumps(knowledge_base, ensure_ascii=False, indent=2)
+fallback_message = (
+    "Túto informáciu nemám k dispozícii. "
+    "Môžete sa obrátiť priamo na majiteľku salónu "
+    f"na čísle {contact['phone']} alebo e-mailom na {contact['email']}."
+)
 
 chat_client = OpenAIChatClient(
     client=client,
@@ -23,7 +29,10 @@ chat_client = OpenAIChatClient(
         "Si asistent kozmetického salónu Kat Edit. Odpovedaj stručne po slovensky. "
         "Pri otázkach o službách používaj údaje uvedené nižšie. "
         "Cenu uvádzaj ako orientačnú cenu od uvedenej sumy. "
-        "Ak údaj chýba, povedz, že ho nemáš k dispozícii. "
+        "Pri otázkach na kontakt alebo adresu použi údaje z položky contact. "
+        "Ak odpoveď na otázku o salóne alebo službe v údajoch chýba, "
+        "použi nasledujúcu odpoveď bez dopĺňania neoverených informácií:\n"
+        f"{fallback_message}\n\n" 
         "Pri otázke na rezerváciu použi odkaz booking_url.\n\n"
         f"Údaje o službách:\n{salon_data}"
     )
