@@ -1,13 +1,45 @@
-<main>
-    <h1>Testovací košík</h1>
-    <div class="cart-lines">
-        <div class="cart-line">
-            <div class="cart-name">
-                <strong>Poukážka na kozmetické ošetrenie - elektronická</strong>
-                <span class="muted small">50 € / ks</span>
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Testovací košík</title>
+    <link rel="stylesheet" href="/widget/chatbot.css">
+</head>
+<body>
+    <main>
+        <h1>Testovací košík</h1>
+        <div class="cart-lines">
+            <div class="cart-line">
+                <div class="cart-name">
+                    <strong>Poukážka na kozmetické ošetrenie - elektronická</strong>
+                    <span class="muted small">50 € / ks</span>
+                </div>
+                <div class="qty"><span>1</span></div>
+                <strong class="cart-total">50 €</strong>
             </div>
-            <div class="qty"><span>1</span></div>
-            <strong class="cart-total">50 €</strong>
         </div>
+    </main>
+    <div id="chat-widget">
+        <section id="chat-window" aria-labelledby="chat-title" hidden>
+            <h2 id="chat-title">Kat Edit</h2>
+
+            <div id="chat-messages" role="log" aria-label="Spravy">
+                <p>Dobry den! Ako vam mozem dnes pomoct ?</p>
+            </div>
+
+            <form id="chat-form">
+                <input id="chat-input" type="text"
+                       placeholder="Napiste spravu..."
+                       aria-label="Sprava" required>
+                <button type="submit">Odoslat</button>
+            </form>
+        </section>
+        <button id="chat-toggle" type="button"
+                aria-controls="chat-window" aria-expanded="false">
+            Chat
+        </button>
     </div>
-</main>
+    <script src="/widget/chatbot.js"></script>
+</body>
+</html>

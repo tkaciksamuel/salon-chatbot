@@ -1,0 +1,57 @@
+#chat-widget {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    text-align: right;
+}
+
+#chat-window {
+    box-sizing: border-box;
+    width: min(360px, calc(100vw - 32px));
+    margin-bottom: 10px;
+    padding: 18px;
+    background: #faf7f4;
+    border: 1px solid #e4d8cf;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgb(27 27 27 / 12%);
+    text-align: left;
+}
+
+#chat-title {
+    margin: 0px;
+    font: 600 30px "Cormorant Garamond", Georgia, serif;
+}
+
+#chat-messages {
+    height: min(210px, 40vh);
+    overflow-y: auto;
+}
+
+#chat-messages a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+#chat-form {
+    display: flex;
+    gap: 8px;
+}
+
+#chat-input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #cbbdb2;
+    border-radius: 999px;
+    font: inherit;
+}
+
+#chat-widget button {
+    padding: 10px 16px;
+    border: 0px;
+    border-radius: 999px;
+    background: #1b1b1b;
+    color: #faf7f4;
+    font: inherit;
+    cursor: pointer;
+}
