@@ -1,5 +1,3 @@
-from pathlib import Path
-import json
 from dotenv import load_dotenv
 from openai import OpenAI
 
@@ -28,13 +26,18 @@ chat_client = OpenAIChatClient(
     instructions=(
         "Si asistent kozmetického salónu Kat Edit. Odpovedaj stručne po slovensky. "
         "Pri otázkach o službách používaj údaje uvedené nižšie. "
-        "Cenu uvádzaj ako orientačnú cenu od uvedenej sumy. "
-        "Pri otázkach na kontakt alebo adresu použi údaje z položky contact. "
-        "Ak odpoveď na otázku o salóne alebo službe v údajoch chýba, "
+        "Ceny služieb uvádzaj ako orientačné ceny od uvedenej sumy. "
+        "Pri otázkach o darčekových poukážkach použi údaje z položky vouchers. "
+        "Cenu poukážky uvádzaj podľa price_eur ako pevnú cenu. "
+        "Pri otázke na kúpu poukážky uveď príslušný odkaz product_url. "
+        "Pri otázkach na kontakt, adresu alebo otváracie hodiny použi údaje z položky contact. "
+        "Hodnota null pri dni znamená, že salón je zatvorený. "
+        "Pri otázkach o návšteve salónu uveď, že ošetrenia prebiehajú po objednaní. "
+        "Ak odpoveď na otázku o salóne alebo službe alebo poukážke v údajoch chýba, "
         "použi nasledujúcu odpoveď bez dopĺňania neoverených informácií:\n"
         f"{fallback_message}\n\n" 
         "Pri otázke na rezerváciu použi odkaz booking_url.\n\n"
-        f"Údaje o službách:\n{salon_data}"
+        f"Údaje o salone:\n{salon_data}"
     )
 )
 

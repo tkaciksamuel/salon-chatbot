@@ -1,0 +1,20 @@
+[
+  {
+    "id": "poukazka-elektronicka",
+    "name": "Poukážka na kozmetické ošetrenie - elektronická",
+    "price_eur": 50,
+    "validity_months": 12,
+    "validity_starts": "Dňom vydania",
+    "fulfillment": "PDF na vytlačenie príde e-mailom hneď po zaplatení.",
+    "product_url": "https://chat.katedit.sk/eshop/poukazka-na-kozmeticke-osetrenie"
+  },
+  {
+    "id": "poukazka-osobny-odber",
+    "name": "Poukážka na kozmetické ošetrenie - osobný odber",
+    "price_eur": 50,
+    "validity_months": 12,
+    "validity_starts": "Dňom vydania",
+    "fulfillment": "Osobný odber v salóne.",
+    "product_url": "https://chat.katedit.sk/eshop/poukazka-na-kozmeticke-osetrenie-osobny-odber"
+  }
+]

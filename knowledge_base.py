@@ -6,6 +6,7 @@ class KnowledgeBase:
         self.directory = Path(__file__).with_name("knowledge_base")
         self.contact = self._load_file("contact.json")
         self.services = self._load_file("services.json")
+        self.vouchers = self._load_file("vouchers.json")
 
     def _load_file(self, filename: str):
         with (self.directory / filename).open(encoding="utf-8") as file:
@@ -13,7 +14,7 @@ class KnowledgeBase:
 
     def as_prompt_text(self) -> str:
         return json.dumps(
-            {"contact": self.contact, "services": self.services},
+            {"contact": self.contact, "services": self.services, "vouchers": self.vouchers},
             ensure_ascii=False,
             indent=2,
         )

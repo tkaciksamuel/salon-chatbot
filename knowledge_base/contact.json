@@ -2,5 +2,15 @@
   "phone": "+421 940 604 047",
   "email": "salon@katedit.eu",
   "address": "Hodžova 204/16, 010 01 Žilina",
-  "source_url": "https://chat.katedit.sk/sluzby"
+  "source_url": "https://chat.katedit.sk/kontakt",
+  "opening_hours": {
+    "pondelok": {"opens": "08:15", "closes": "18:00"},
+    "utorok": {"opens": "08:15", "closes": "18:00"},
+    "streda": {"opens": "08:15", "closes": "18:00"},
+    "štvrtok": {"opens": "08:15", "closes": "18:00"},
+    "piatok": {"opens": "08:15", "closes": "18:00"},
+    "sobota": {"opens": "09:00", "closes": "14:00"},
+    "nedeľa": null
+  },
+  "appointment_required": true
 }

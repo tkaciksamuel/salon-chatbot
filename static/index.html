@@ -5,6 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Salon chat demo</title>
     <style>
+        .demo-header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 12px 16px;
+        }
+        .basket-button {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: #1b1b1b;
+            color: #faf7f4;
+            text-decoration: none;
+        }
         #chat-widget {
             position: fixed;
             right: 16px;
@@ -65,6 +79,9 @@
     </style>
 </head>
 <body>
+    <header class="demo-header">
+        <a class="basket-button" href="/kosik">Košík</a>
+    </header>
     <div id="chat-widget">
         <section id="chat-window" aria-labelledby="chat-title" hidden>
             <h2 id="chat-title">Kat Edit</h2>
@@ -124,6 +141,7 @@
             chatInput.focus();
             chatMessages.scrollTop = chatMessages.scrollHeight;
         });
-    </script>
+        </script>
+    <script src="/widget/chatbot.js"></script>
 </body>
 </html>
