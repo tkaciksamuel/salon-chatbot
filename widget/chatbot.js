@@ -61,7 +61,7 @@ chatForm.addEventListener("submit", (event) => {
 
     if (/lash\s+lifting/i.test(message)) {
         const link = document.createElement("a");
-        link.href = "https://chat.katedit.sk/sluzby#lash-lifting";
+        link.href = "https://www.katedit.eu/sluzby#lash-lifting";
         link.textContent = "Lash lifting – viac a cena";
         reply.append("Kat Edit: Podrobnosti a cenu nájdete tu: ", link);
     } else {

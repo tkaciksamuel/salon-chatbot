@@ -5,8 +5,8 @@
     "description": "Ošetrenie zmiešanej až mastnej pleti zahŕňa posúdenie pokožky, peeling, zmäkčenie, manuálne čistenie a masku.",
     "duration_minutes": 90,
     "starting_price_eur": 40,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=1"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=1"
   },
   {
     "id": "kompletne-osetrenie-pleti-s-masazou",
@@ -14,8 +14,8 @@
     "description": "Čistenie pleti spojené s relaxačnou masážou tváre, krku a dekoltu.",
     "duration_minutes": 90,
     "starting_price_eur": 45,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=2"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=2"
   },
   {
     "id": "masaz-tvare-krku-a-dekoltu",
@@ -23,8 +23,8 @@
     "description": "Relaxačná masáž tváre, krku a dekoltu s použitím oleja alebo masážneho krému.",
     "duration_minutes": 90,
     "starting_price_eur": 40,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=3"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=3"
   },
   {
     "id": "uprava-obocia",
@@ -32,8 +32,8 @@
     "description": "Obočie sa upraví podľa tvaru tváre pomocou pinzety, nite alebo vosku.",
     "duration_minutes": 20,
     "starting_price_eur": 5,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=4"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=4"
   },
   {
     "id": "uprava-a-farbenie-obocia",
@@ -41,8 +41,8 @@
     "description": "Úprava tvaru obočia a jeho zvýraznenie farbou alebo hennou.",
     "duration_minutes": 20,
     "starting_price_eur": 12,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=5"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=5"
   },
   {
     "id": "farbenie-rias",
@@ -50,8 +50,8 @@
     "description": "Farbenie zvýrazní prirodzené riasy aj bez použitia maskary.",
     "duration_minutes": 25,
     "starting_price_eur": 10,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=7"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=7"
   },
   {
     "id": "prilezitostne-licenie",
@@ -59,8 +59,8 @@
     "description": "Dlhotrvácne líčenie pre svadbu, ples alebo inú slávnosť. Salón odporúča skúšku líčenia.",
     "duration_minutes": 120,
     "starting_price_eur": 50,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=9"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=9"
   },
   {
     "id": "vecerne-licenie",
@@ -68,8 +68,8 @@
     "description": "Líčenie prispôsobené večernému osvetleniu zahŕňa prípravu pleti a úpravu obočia. Trsové mihalnice sú na vyžiadanie.",
     "duration_minutes": 75,
     "starting_price_eur": 20,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=10"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=10"
   },
   {
     "id": "dermaplaning",
@@ -77,8 +77,8 @@
     "description": "Ošetrenie tváre zahŕňa povrchové čistenie, odstránenie odumretých buniek a jemných chĺpkov čepieľkou, upokojujúcu masku a jemnú masáž.",
     "duration_minutes": 90,
     "starting_price_eur": 35,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=11"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=11"
   },
   {
     "id": "hydra-dew-pure-facial",
@@ -86,8 +86,8 @@
     "description": "Hydratačné a výživné ošetrenie určené pre suchú, tenkú alebo poškodenú pleť.",
     "duration_minutes": 120,
     "starting_price_eur": 55,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=8"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=8"
   },
   {
     "id": "fusion",
@@ -95,8 +95,8 @@
     "description": "Relaxačné ošetrenie tváre vo variantoch matcha, lesné plody, vanilka alebo čokoláda.",
     "duration_minutes": 70,
     "starting_price_eur": 25,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=13"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=13"
   },
   {
     "id": "opti-firm",
@@ -104,8 +104,8 @@
     "description": "Ošetrenie očného okolia zamerané na vzhľad jemných liniek a vrások.",
     "duration_minutes": 60,
     "starting_price_eur": 22,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=14"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=14"
   },
   {
     "id": "red-out-facial",
@@ -113,8 +113,8 @@
     "description": "Upokojujúce a hydratačné ošetrenie zamerané na citlivú pleť so sklonom k začervenaniu.",
     "duration_minutes": 60,
     "starting_price_eur": 35.50,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=6"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=6"
   },
   {
     "id": "seaweed-treatment",
@@ -122,8 +122,8 @@
     "description": "Rozjasňujúce ošetrenie pleti s morskými riasami a multivitamínovým sérom s vitamínom C.",
     "duration_minutes": 55,
     "starting_price_eur": 27,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=12"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=12"
   },
   {
     "id": "triple-action-lift-peptide-cryo-facial",
@@ -131,7 +131,7 @@
     "description": "Chladivé ošetrenie tváre zamerané na sviežejší a rozjasnený vzhľad pleti.",
     "duration_minutes": 120,
     "starting_price_eur": 60,
-    "source_url": "https://chat.katedit.sk/sluzby",
-    "booking_url": "https://chat.katedit.sk/rezervacia?sluzba=15"
+    "source_url": "https://www.katedit.eu/sluzby",
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=15"
   }
 ]

@@ -34,7 +34,7 @@ instruction_sections = {
     ),
     "Nákupný košík": (
         "Pri otázkach na obsah, počet položiek alebo celkovú cenu košíka "
-        "odkáž používateľa na https://chat.katedit.sk/kosik."
+        "odkáž používateľa na https://www.katedit.eu/kosik."
     ),
     "Rezervácie a dostupnosť": (
         "Pri otázke na rezerváciu konkrétnej služby použi jej booking_url. "
