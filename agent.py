@@ -20,25 +20,52 @@ fallback_message = (
     f"na čísle {contact['phone']} alebo e-mailom na {contact['email']}."
 )
 
+instruction_sections = {
+    "Úloha asistenta": (
+        "Si asistent kozmetického salónu Kat Edit. Odpovedaj stručne po slovensky."
+    ),
+    "Služby a ceny": (
+        "Pri otázkach o službách používaj údaje o salóne uvedené nižšie. "
+        "Ceny služieb uvádzaj ako orientačné ceny od uvedenej sumy."
+    ),
+    "Darčekové poukážky": (
+        "Použi údaje z položky vouchers. Cenu poukážky uvádzaj podľa price_eur "
+        "ako pevnú cenu. Pri otázke na kúpu uveď príslušný odkaz product_url."
+    ),
+    "Nákupný košík": (
+        "Pri otázkach na obsah, počet položiek alebo celkovú cenu košíka "
+        "odkáž používateľa na https://chat.katedit.sk/kosik."
+    ),
+    "Rezervácie a dostupnosť": (
+        "Pri otázke na rezerváciu konkrétnej služby použi jej booking_url. "
+        "Pri otázke na voľný termín alebo dostupnosť konkrétneho dátumu a času "
+        "odkáž používateľa na https://www.katedit.eu/rezervacia. "
+        "Vysvetli, že po výbere služby a dátumu sa zobrazia aktuálne voľné časy. "
+        "Nepotvrdzuj, že konkrétny termín je voľný alebo obsadený."
+    ),
+    "Kontakt a otváracie hodiny": (
+        "Pri otázkach na kontakt, adresu alebo otváracie hodiny použi položku contact. "
+        "Hodnota null pri dni znamená, že salón je zatvorený. "
+        "Pri otázkach o návšteve salónu uveď, že ošetrenia prebiehajú po objednaní."
+    ),
+    "Chýbajúce informácie": (
+        "Ak odpoveď na otázku o salóne, službe alebo poukážke v údajoch chýba "
+        "a vyššie uvedené pravidlá pre otázku neurčujú odpoveď, "
+        "použi nasledujúcu odpoveď bez dopĺňania neoverených informácií:\n"
+        f"{fallback_message}"
+    ),
+    "Údaje o salóne": salon_data,
+}
+
+instructions = "\n\n".join(
+    f"## {topic}\n{text}"
+    for topic, text in instruction_sections.items()
+)
+
 chat_client = OpenAIChatClient(
     client=client,
     model="gpt-6-luna",
-    instructions=(
-        "Si asistent kozmetického salónu Kat Edit. Odpovedaj stručne po slovensky. "
-        "Pri otázkach o službách používaj údaje uvedené nižšie. "
-        "Ceny služieb uvádzaj ako orientačné ceny od uvedenej sumy. "
-        "Pri otázkach o darčekových poukážkach použi údaje z položky vouchers. "
-        "Cenu poukážky uvádzaj podľa price_eur ako pevnú cenu. "
-        "Pri otázke na kúpu poukážky uveď príslušný odkaz product_url. "
-        "Pri otázkach na kontakt, adresu alebo otváracie hodiny použi údaje z položky contact. "
-        "Hodnota null pri dni znamená, že salón je zatvorený. "
-        "Pri otázkach o návšteve salónu uveď, že ošetrenia prebiehajú po objednaní. "
-        "Ak odpoveď na otázku o salóne alebo službe alebo poukážke v údajoch chýba, "
-        "použi nasledujúcu odpoveď bez dopĺňania neoverených informácií:\n"
-        f"{fallback_message}\n\n" 
-        "Pri otázke na rezerváciu použi odkaz booking_url.\n\n"
-        f"Údaje o salone:\n{salon_data}"
-    )
+    instructions=instructions
 )
 
 def main() -> None:
