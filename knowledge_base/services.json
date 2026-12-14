@@ -6,7 +6,8 @@
     "duration_minutes": 90,
     "starting_price_eur": 40,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=1"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=1",
+    "video_url": "https://www.katedit.eu/videa#cistenie-pleti"
   },
   {
     "id": "kompletne-osetrenie-pleti-s-masazou",
@@ -15,7 +16,8 @@
     "duration_minutes": 90,
     "starting_price_eur": 45,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=2"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=2",
+    "video_url": "https://www.katedit.eu/videa#kozmeticka-masaz"
   },
   {
     "id": "masaz-tvare-krku-a-dekoltu",
@@ -24,7 +26,8 @@
     "duration_minutes": 90,
     "starting_price_eur": 40,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=3"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=3",
+    "video_url": "https://www.katedit.eu/videa#kozmeticka-masaz"
   },
   {
     "id": "uprava-obocia",
@@ -33,7 +36,8 @@
     "duration_minutes": 20,
     "starting_price_eur": 5,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=4"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=4",
+    "video_url": null
   },
   {
     "id": "uprava-a-farbenie-obocia",
@@ -42,7 +46,8 @@
     "duration_minutes": 20,
     "starting_price_eur": 12,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=5"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=5",
+    "video_url": "https://www.katedit.eu/videa#obocie-farba-vs-hena"
   },
   {
     "id": "farbenie-rias",
@@ -51,7 +56,8 @@
     "duration_minutes": 25,
     "starting_price_eur": 10,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=7"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=7",
+    "video_url": null
   },
   {
     "id": "prilezitostne-licenie",
@@ -60,7 +66,8 @@
     "duration_minutes": 120,
     "starting_price_eur": 50,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=9"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=9",
+    "video_url": "https://www.katedit.eu/videa#licenie"
   },
   {
     "id": "vecerne-licenie",
@@ -69,7 +76,8 @@
     "duration_minutes": 75,
     "starting_price_eur": 20,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=10"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=10",
+    "video_url": "https://www.katedit.eu/videa#licenie"
   },
   {
     "id": "dermaplaning",
@@ -78,7 +86,8 @@
     "duration_minutes": 90,
     "starting_price_eur": 35,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=11"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=11",
+    "video_url": "https://www.katedit.eu/videa#dermaplaning"
   },
   {
     "id": "hydra-dew-pure-facial",
@@ -87,7 +96,8 @@
     "duration_minutes": 120,
     "starting_price_eur": 55,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=8"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=8",
+    "video_url": "https://www.katedit.eu/videa#hydra-dew-facial"
   },
   {
     "id": "fusion",
@@ -96,7 +106,8 @@
     "duration_minutes": 70,
     "starting_price_eur": 25,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=13"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=13",
+    "video_url": null
   },
   {
     "id": "opti-firm",
@@ -105,7 +116,8 @@
     "duration_minutes": 60,
     "starting_price_eur": 22,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=14"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=14",
+    "video_url": "https://www.katedit.eu/videa#opti-firm"
   },
   {
     "id": "red-out-facial",
@@ -114,7 +126,8 @@
     "duration_minutes": 60,
     "starting_price_eur": 35.50,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=6"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=6",
+    "video_url": "https://www.katedit.eu/videa#red-out-facial"
   },
   {
     "id": "seaweed-treatment",
@@ -123,7 +136,8 @@
     "duration_minutes": 55,
     "starting_price_eur": 27,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=12"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=12",
+    "video_url": "https://www.katedit.eu/videa#seaweed-treatment"
   },
   {
     "id": "triple-action-lift-peptide-cryo-facial",
@@ -132,6 +146,7 @@
     "duration_minutes": 120,
     "starting_price_eur": 60,
     "source_url": "https://www.katedit.eu/sluzby",
-    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=15"
+    "booking_url": "https://www.katedit.eu/rezervacia?sluzba=15",
+    "video_url": null
   }
 ]

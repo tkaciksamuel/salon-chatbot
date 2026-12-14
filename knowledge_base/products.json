@@ -1,0 +1,157 @@
+[
+  {
+    "id": "vita-cura-darcekova-kolekcia",
+    "name": "Vita Cura® darčeková kolekcia",
+    "description": "Darčeková súprava troch prípravkov s peptidmi a zložkami z morských rias pre zrelú pleť.",
+    "price_eur": 269,
+    "product_url": "https://www.katedit.eu/eshop/vita-cura-darcekova-kolekcia"
+  },
+  {
+    "id": "biolight-startovaci-set",
+    "name": "Biolight® štartovací set",
+    "description": "Skúšobná súprava s piatimi prípravkami Biolight®.",
+    "price_eur": 85,
+    "product_url": "https://www.katedit.eu/eshop/biolight-startovaci-set"
+  },
+  {
+    "id": "hydra-4-startovaci-set",
+    "name": "Hydra 4® štartovací set",
+    "description": "Skúšobná súprava s piatimi prípravkami Hydra 4®.",
+    "price_eur": 70,
+    "product_url": "https://www.katedit.eu/eshop/hydra-4-startovaci-set"
+  },
+  {
+    "id": "triple-action-lift-startovaci-set",
+    "name": "Triple Action Lift štartovací set",
+    "description": "Mini balenia všetkých prípravkov z peptidového radu Triple Action Lift.",
+    "price_eur": 50,
+    "product_url": "https://www.katedit.eu/eshop/triple-action-lift-startovaci-set"
+  },
+  {
+    "id": "t-zone-balance-startovaci-set",
+    "name": "T-Zone Balance štartovací set",
+    "description": "Skúšobná súprava s piatimi prípravkami T-Zone Balance.",
+    "price_eur": 70,
+    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-startovaci-set"
+  },
+  {
+    "id": "vita-cura-startovaci-set",
+    "name": "Vita Cura® štartovací set",
+    "description": "Skúšobná súprava s piatimi prípravkami Vita Cura®.",
+    "price_eur": 76,
+    "product_url": "https://www.katedit.eu/eshop/vita-cura-startovaci-set"
+  },
+  {
+    "id": "hydra-refine-cistiaca-pena-na-problematicku-plet",
+    "name": "Hydra Refine® čistiaca pena na problematickú pleť",
+    "description": "Odličovacia a čistiaca pena bez mydla pre mastnú, zmiešanú alebo aknóznu pleť.",
+    "price_eur": 43,
+    "size": "150 ml",
+    "product_url": "https://www.katedit.eu/eshop/hydra-refine-cistiaca-pena-na-problematicku-plet"
+  },
+  {
+    "id": "mechanicky-peeling-s-medom-a-mandlami",
+    "name": "Mechanický peeling s medom a mandľami",
+    "description": "Zrnitý peeling pre zmiešanú pleť, ktorý sa dá použiť aj ako maska.",
+    "price_eur": 49,
+    "size": "125 ml / 150 g",
+    "product_url": "https://www.katedit.eu/eshop/mechanicky-peeling-s-medom-a-mandlami"
+  },
+  {
+    "id": "t-zone-balance-cistiace-mlieko-na-problematicku-plet",
+    "name": "T-Zone Balance čistiace mlieko na problematickú pleť",
+    "description": "Nekomedogénne odličovacie mlieko bez mydla pre zmiešanú a mastnú pleť.",
+    "price_eur": 39,
+    "size": "177 ml / 170 g",
+    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-cistiace-mlieko-na-problematicku-plet"
+  },
+  {
+    "id": "t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c",
+    "name": "T-Zone Balance hydratačné sérum s kyselinou hyalurónovou a vitamínom C",
+    "description": "Sérum určené na hydratáciu pleti.",
+    "price_eur": 55,
+    "size": "30 ml",
+    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c"
+  },
+  {
+    "id": "t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet",
+    "name": "T-Zone Balance ľahký hydratačný krém pre problematickú pleť",
+    "description": "Nekomedogénny krém na hydratáciu zmiešanej alebo mastnej pleti.",
+    "price_eur": 39,
+    "size": "60 ml / 59 g",
+    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet"
+  },
+  {
+    "id": "t-zone-balance-pletova-voda-na-problematicku-plet",
+    "name": "T-Zone Balance pleťová voda na problematickú pleť",
+    "description": "Hydratačné tonikum bez alkoholu pre zmiešanú a mastnú pleť.",
+    "price_eur": 36,
+    "size": "177 ml",
+    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-pletova-voda-na-problematicku-plet"
+  },
+  {
+    "id": "hydra-4-cistiaci-krem",
+    "name": "Hydra 4® čistiaci krém",
+    "description": "Krém na jemné čistenie a odličovanie bez vysušovania pleti.",
+    "price_eur": 45,
+    "product_url": "https://www.katedit.eu/eshop/hydra-4-cistiaci-krem"
+  },
+  {
+    "id": "hydra-4-hydratacny-denny-krem",
+    "name": "Hydra 4® hydratačný denný krém",
+    "description": "Denná hydratácia pre citlivú pleť v ľahkej krémovej forme.",
+    "price_eur": 45,
+    "product_url": "https://www.katedit.eu/eshop/hydra-4-hydratacny-denny-krem"
+  },
+  {
+    "id": "red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom",
+    "name": "Red-Out® jemný hydratačný krém s extraktmi z morských rias a striebrom",
+    "description": "Krém na hydratáciu pleti so sklonom k začervenaniu. Obsahuje aj kyselinu hyalurónovú.",
+    "price_eur": 96,
+    "product_url": "https://www.katedit.eu/eshop/red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom"
+  },
+  {
+    "id": "red-out-serum",
+    "name": "Red-Out® sérum",
+    "description": "Sérum určené na upokojenie pleti so začervenaním alebo podráždením.",
+    "price_eur": 91,
+    "product_url": "https://www.katedit.eu/eshop/red-out-serum"
+  },
+  {
+    "id": "opti-firm-krem-na-ocne-kontury",
+    "name": "Opti-Firm® krém na očné kontúry",
+    "description": "Hydratačná starostlivosť o očné okolie pre všetky typy pleti. Súčasťou balenia je masážna guľôčka.",
+    "price_eur": 78,
+    "size": "15 ml / 15 g",
+    "product_url": "https://www.katedit.eu/eshop/opti-firm-krem-na-ocne-kontury"
+  },
+  {
+    "id": "triple-action-lift-peptidove-serum",
+    "name": "Triple Action Lift peptidové sérum",
+    "description": "Hydratačné a spevňujúce sérum so štyrmi peptidmi a extraktmi z rastliny Mirabilis jalapa a morskej riasy Laminaria digitata.",
+    "price_eur": 130,
+    "size": "30 ml",
+    "product_url": "https://www.katedit.eu/eshop/triple-action-lift-peptidove-serum"
+  },
+  {
+    "id": "hydra-dew-pure-startovaci-set",
+    "name": "Hydra Dew Pure™ štartovací set",
+    "description": "Súprava piatich produktov z radu Hydra Dew Pure™.",
+    "price_eur": 72,
+    "product_url": "https://www.katedit.eu/eshop/hydra-dew-pure-startovaci-set"
+  },
+  {
+    "id": "hydra-medic-startovaci-set",
+    "name": "Hydra Medic® štartovací set",
+    "description": "Súprava piatich produktov z radu Hydra Medic®.",
+    "price_eur": 65,
+    "product_url": "https://www.katedit.eu/eshop/hydra-medic-startovaci-set"
+  },
+  {
+    "id": "hydra-blue-startovaci-set",
+    "name": "Hydra Blue® štartovací set",
+    "description": "Súprava piatich produktov z radu Hydra Blue®.",
+    "price_eur": 76,
+    "product_url": "https://www.katedit.eu/eshop/hydra-blue-startovaci-set"
+  }
+]

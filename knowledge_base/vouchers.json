@@ -1,7 +1,7 @@
 [
   {
     "id": "poukazka-elektronicka",
-    "name": "Poukážka na kozmetické ošetrenie - elektronická",
+    "name": "Poukážka na kozmetické ošetrenie - elektronická (50 EUR)",
     "price_eur": 50,
     "validity_months": 12,
     "validity_starts": "Dňom vydania",
@@ -16,5 +16,23 @@
     "validity_starts": "Dňom vydania",
     "fulfillment": "Osobný odber v salóne.",
     "product_url": "https://www.katedit.eu/eshop/poukazka-na-kozmeticke-osetrenie-osobny-odber"
+  },
+  {
+    "id": "poukazka-elektronicka-25",
+    "name": "Poukážka na kozmetické ošetrenie - elektronická (25 EUR)",
+    "price_eur": 25,
+    "validity_months": 12,
+    "validity_starts": "Dňom vydania",
+    "fulfillment": "Elektronická poukážka.",
+    "product_url": "https://www.katedit.eu/eshop/poukazka-na-kozmeticke-osetrenie-elektronicka"
+  },
+  {
+    "id": "poukazka-elektronicka-70",
+    "name": "Poukážka na kozmetické ošetrenie - elektronická (70 EUR)",
+    "price_eur": 70,
+    "validity_months": 12,
+    "validity_starts": "Dňom vydania",
+    "fulfillment": "Elektronická poukážka.",
+    "product_url": "https://www.katedit.eu/eshop/poukazka-na-kozmeticke-osetrenie-elektronicka-70-eur"
   }
 ]

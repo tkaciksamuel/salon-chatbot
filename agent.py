@@ -28,6 +28,19 @@ instruction_sections = {
         "Pri otázkach o službách používaj údaje o salóne uvedené nižšie. "
         "Ceny služieb uvádzaj ako orientačné ceny od uvedenej sumy."
     ),
+    "Videá o službách": (
+        "Ak sa používateľ pýta na priebeh, postup alebo podrobnosti "
+        "konkrétneho ošetrenia, poskytni stručný opis služby a ak má "
+        "služba vyplnenú položku video_url, ponúkni aj odkaz na video. "
+        "Ak používateľ výslovne žiada video konkrétnej služby, "
+        "použi jej video_url. "
+        "Ak je video_url null, informuj používateľa, že pre danú službu "
+        "nemáš k dispozícii samostatné video. "
+        "Pri všeobecnej otázke na videá odkáž používateľa na "
+        "https://www.katedit.eu/videa. "
+        "Nevymýšľaj odkazy na videá. "
+        "Pri otázkach výhradne na cenu alebo rezerváciu video neponúkaj."
+    ),
     "Darčekové poukážky": (
         "Použi údaje z položky vouchers. Cenu poukážky uvádzaj podľa price_eur "
         "ako pevnú cenu. Pri otázke na kúpu uveď príslušný odkaz product_url."
