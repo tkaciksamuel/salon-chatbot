@@ -1,157 +1,601 @@
-[
-  {
-    "id": "vita-cura-darcekova-kolekcia",
-    "name": "Vita Cura® darčeková kolekcia",
-    "description": "Darčeková súprava troch prípravkov s peptidmi a zložkami z morských rias pre zrelú pleť.",
-    "price_eur": 269,
-    "product_url": "https://www.katedit.eu/eshop/vita-cura-darcekova-kolekcia"
-  },
-  {
-    "id": "biolight-startovaci-set",
-    "name": "Biolight® štartovací set",
-    "description": "Skúšobná súprava s piatimi prípravkami Biolight®.",
-    "price_eur": 85,
-    "product_url": "https://www.katedit.eu/eshop/biolight-startovaci-set"
-  },
-  {
-    "id": "hydra-4-startovaci-set",
-    "name": "Hydra 4® štartovací set",
-    "description": "Skúšobná súprava s piatimi prípravkami Hydra 4®.",
-    "price_eur": 70,
-    "product_url": "https://www.katedit.eu/eshop/hydra-4-startovaci-set"
-  },
-  {
-    "id": "triple-action-lift-startovaci-set",
-    "name": "Triple Action Lift štartovací set",
-    "description": "Mini balenia všetkých prípravkov z peptidového radu Triple Action Lift.",
-    "price_eur": 50,
-    "product_url": "https://www.katedit.eu/eshop/triple-action-lift-startovaci-set"
-  },
-  {
-    "id": "t-zone-balance-startovaci-set",
-    "name": "T-Zone Balance štartovací set",
-    "description": "Skúšobná súprava s piatimi prípravkami T-Zone Balance.",
-    "price_eur": 70,
-    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-startovaci-set"
-  },
-  {
-    "id": "vita-cura-startovaci-set",
-    "name": "Vita Cura® štartovací set",
-    "description": "Skúšobná súprava s piatimi prípravkami Vita Cura®.",
-    "price_eur": 76,
-    "product_url": "https://www.katedit.eu/eshop/vita-cura-startovaci-set"
-  },
-  {
-    "id": "hydra-refine-cistiaca-pena-na-problematicku-plet",
-    "name": "Hydra Refine® čistiaca pena na problematickú pleť",
-    "description": "Odličovacia a čistiaca pena bez mydla pre mastnú, zmiešanú alebo aknóznu pleť.",
-    "price_eur": 43,
-    "size": "150 ml",
-    "product_url": "https://www.katedit.eu/eshop/hydra-refine-cistiaca-pena-na-problematicku-plet"
-  },
-  {
-    "id": "mechanicky-peeling-s-medom-a-mandlami",
-    "name": "Mechanický peeling s medom a mandľami",
-    "description": "Zrnitý peeling pre zmiešanú pleť, ktorý sa dá použiť aj ako maska.",
-    "price_eur": 49,
-    "size": "125 ml / 150 g",
-    "product_url": "https://www.katedit.eu/eshop/mechanicky-peeling-s-medom-a-mandlami"
-  },
-  {
-    "id": "t-zone-balance-cistiace-mlieko-na-problematicku-plet",
-    "name": "T-Zone Balance čistiace mlieko na problematickú pleť",
-    "description": "Nekomedogénne odličovacie mlieko bez mydla pre zmiešanú a mastnú pleť.",
-    "price_eur": 39,
-    "size": "177 ml / 170 g",
-    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-cistiace-mlieko-na-problematicku-plet"
-  },
-  {
-    "id": "t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c",
-    "name": "T-Zone Balance hydratačné sérum s kyselinou hyalurónovou a vitamínom C",
-    "description": "Sérum určené na hydratáciu pleti.",
-    "price_eur": 55,
-    "size": "30 ml",
-    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c"
-  },
-  {
-    "id": "t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet",
-    "name": "T-Zone Balance ľahký hydratačný krém pre problematickú pleť",
-    "description": "Nekomedogénny krém na hydratáciu zmiešanej alebo mastnej pleti.",
-    "price_eur": 39,
-    "size": "60 ml / 59 g",
-    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet"
-  },
-  {
-    "id": "t-zone-balance-pletova-voda-na-problematicku-plet",
-    "name": "T-Zone Balance pleťová voda na problematickú pleť",
-    "description": "Hydratačné tonikum bez alkoholu pre zmiešanú a mastnú pleť.",
-    "price_eur": 36,
-    "size": "177 ml",
-    "product_url": "https://www.katedit.eu/eshop/t-zone-balance-pletova-voda-na-problematicku-plet"
-  },
-  {
-    "id": "hydra-4-cistiaci-krem",
-    "name": "Hydra 4® čistiaci krém",
-    "description": "Krém na jemné čistenie a odličovanie bez vysušovania pleti.",
-    "price_eur": 45,
-    "product_url": "https://www.katedit.eu/eshop/hydra-4-cistiaci-krem"
-  },
-  {
-    "id": "hydra-4-hydratacny-denny-krem",
-    "name": "Hydra 4® hydratačný denný krém",
-    "description": "Denná hydratácia pre citlivú pleť v ľahkej krémovej forme.",
-    "price_eur": 45,
-    "product_url": "https://www.katedit.eu/eshop/hydra-4-hydratacny-denny-krem"
-  },
-  {
-    "id": "red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom",
-    "name": "Red-Out® jemný hydratačný krém s extraktmi z morských rias a striebrom",
-    "description": "Krém na hydratáciu pleti so sklonom k začervenaniu. Obsahuje aj kyselinu hyalurónovú.",
-    "price_eur": 96,
-    "product_url": "https://www.katedit.eu/eshop/red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom"
-  },
-  {
-    "id": "red-out-serum",
-    "name": "Red-Out® sérum",
-    "description": "Sérum určené na upokojenie pleti so začervenaním alebo podráždením.",
-    "price_eur": 91,
-    "product_url": "https://www.katedit.eu/eshop/red-out-serum"
-  },
-  {
-    "id": "opti-firm-krem-na-ocne-kontury",
-    "name": "Opti-Firm® krém na očné kontúry",
-    "description": "Hydratačná starostlivosť o očné okolie pre všetky typy pleti. Súčasťou balenia je masážna guľôčka.",
-    "price_eur": 78,
-    "size": "15 ml / 15 g",
-    "product_url": "https://www.katedit.eu/eshop/opti-firm-krem-na-ocne-kontury"
-  },
-  {
-    "id": "triple-action-lift-peptidove-serum",
-    "name": "Triple Action Lift peptidové sérum",
-    "description": "Hydratačné a spevňujúce sérum so štyrmi peptidmi a extraktmi z rastliny Mirabilis jalapa a morskej riasy Laminaria digitata.",
-    "price_eur": 130,
-    "size": "30 ml",
-    "product_url": "https://www.katedit.eu/eshop/triple-action-lift-peptidove-serum"
-  },
-  {
-    "id": "hydra-dew-pure-startovaci-set",
-    "name": "Hydra Dew Pure™ štartovací set",
-    "description": "Súprava piatich produktov z radu Hydra Dew Pure™.",
-    "price_eur": 72,
-    "product_url": "https://www.katedit.eu/eshop/hydra-dew-pure-startovaci-set"
-  },
-  {
-    "id": "hydra-medic-startovaci-set",
-    "name": "Hydra Medic® štartovací set",
-    "description": "Súprava piatich produktov z radu Hydra Medic®.",
-    "price_eur": 65,
-    "product_url": "https://www.katedit.eu/eshop/hydra-medic-startovaci-set"
-  },
-  {
-    "id": "hydra-blue-startovaci-set",
-    "name": "Hydra Blue® štartovací set",
-    "description": "Súprava piatich produktov z radu Hydra Blue®.",
-    "price_eur": 76,
-    "product_url": "https://www.katedit.eu/eshop/hydra-blue-startovaci-set"
-  }
-]
+{
+  "sets": [
+    {
+      "id": "vita-cura-darcekova-kolekcia",
+      "name": "Vita Cura® darčeková kolekcia",
+      "description": "Darčeková súprava troch prípravkov s peptidmi a zložkami z morských rias pre zrelú pleť.",
+      "price_eur": 269,
+      "product_url": "https://www.katedit.eu/eshop/vita-cura-darcekova-kolekcia",
+      "contains": [
+        "Obnovujúce sérum (30 ml)",
+        "Spevňujúci krém (50 ml)",
+        "Sérum Opti-Lift (5 ml)"
+      ],
+      "skin_types": [
+        "zrelá"
+      ],
+      "benefits": [
+        "spevnenie pleti",
+        "zmiernenie viditeľnosti jemných vrások"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "peptidy",
+        "extrakt z kvetov červenej ďateliny"
+      ]
+    },
+    {
+      "id": "biolight-startovaci-set",
+      "name": "Biolight® štartovací set",
+      "description": "Skúšobná súprava s piatimi prípravkami Biolight®.",
+      "price_eur": 85,
+      "product_url": "https://www.katedit.eu/eshop/biolight-startovaci-set",
+      "contains": [
+        "Čistiaci prípravok (30 ml)",
+        "Tonikum (30 ml)",
+        "Sérum (10 ml)",
+        "Denný krém (15 ml)",
+        "Nočný krém (15 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiaci prípravok (30 ml)": "Ráno a večer.",
+        "Tonikum (30 ml)": "Dvakrát denne alebo kedykoľvek počas dňa na osvieženie.",
+        "Sérum (10 ml)": "Ráno a večer.",
+        "Denný krém (15 ml)": "Ráno.",
+        "Nočný krém (15 ml)": "Večer."
+      },
+      "skin_types": [
+        "s nerovnomernou pigmentáciou",
+        "bez jasu"
+      ],
+      "benefits": [
+        "rozjasnenie pleti",
+        "zjednotenie tónu pleti"
+      ],
+      "key_ingredients": [
+        "komplex Laminaria",
+        "sladké drievko",
+        "pupočník ázijský"
+      ]
+    },
+    {
+      "id": "hydra-4-startovaci-set",
+      "name": "Hydra 4® štartovací set",
+      "description": "Skúšobná súprava s piatimi prípravkami Hydra 4®.",
+      "price_eur": 70,
+      "product_url": "https://www.katedit.eu/eshop/hydra-4-startovaci-set",
+      "contains": [
+        "Čistiaci krém (30 ml)",
+        "Upokojujúce tonikum",
+        "Sérum Red-Out (10 ml)",
+        "Denný hydratačný krém (15 ml)",
+        "Upokojujúca ílová maska (30 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiaci krém (30 ml)": "Ráno a večer.",
+        "Upokojujúce tonikum": "Dvakrát denne alebo podľa potreby.",
+        "Sérum Red-Out (10 ml)": "Ráno a večer.",
+        "Denný hydratačný krém (15 ml)": "Ráno.",
+        "Upokojujúca ílová maska (30 ml)": "2–3 razy týždenne."
+      },
+      "skin_types": [
+        "citlivá",
+        "podráždená",
+        "veľmi suchá"
+      ],
+      "benefits": [
+        "upokojenie pleti",
+        "výživa pleti",
+        "zmiernenie prejavov podráždenia"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "mikrostriebro",
+        "extrakt z olivových listov",
+        "harmanček",
+        "zelený čaj"
+      ]
+    },
+    {
+      "id": "triple-action-lift-startovaci-set",
+      "name": "Triple Action Lift štartovací set",
+      "description": "Mini balenia všetkých prípravkov z peptidového radu Triple Action Lift.",
+      "price_eur": 50,
+      "product_url": "https://www.katedit.eu/eshop/triple-action-lift-startovaci-set",
+      "contains": [
+        "Chladivá peptidová hmla (mini balenie)",
+        "Peptidové sérum (5 ml)",
+        "Peptidový pleťový krém (5 ml)",
+        "Kozmetická taštička Repêchage"
+      ],
+      "skin_types": [],
+      "benefits": [
+        "osvieženie pleti",
+        "hydratácia",
+        "spevnenie pleti",
+        "zmiernenie viditeľnosti mimických vrások"
+      ],
+      "key_ingredients": [
+        "acetyl hexapeptid-8",
+        "palmitoyl tripeptid-5",
+        "palmitoyl tripeptid-1",
+        "palmitoyl tetrapeptid-7",
+        "mentyl laktát",
+        "morské riasy"
+      ]
+    },
+    {
+      "id": "t-zone-balance-startovaci-set",
+      "name": "T-Zone Balance štartovací set",
+      "description": "Skúšobná súprava s piatimi prípravkami T-Zone Balance.",
+      "price_eur": 70,
+      "product_url": "https://www.katedit.eu/eshop/t-zone-balance-startovaci-set",
+      "contains": [
+        "Čistiace mlieko (30 ml)",
+        "Pleťová voda (29 ml)",
+        "Hydratačné sérum (10 ml)",
+        "Hydratačný krém (15 ml)",
+        "Mechanický peeling s medom a mandľami (30 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiace mlieko (30 ml)": "Ráno a večer.",
+        "Pleťová voda (29 ml)": "Po očistení alebo podľa potreby na osvieženie.",
+        "Hydratačné sérum (10 ml)": "Ráno a večer.",
+        "Hydratačný krém (15 ml)": "Ráno a večer alebo podľa potreby.",
+        "Mechanický peeling s medom a mandľami (30 ml)": "2–3 razy týždenne."
+      },
+      "skin_types": [
+        "zmiešaná"
+      ],
+      "benefits": [
+        "čistenie pleti",
+        "hydratácia",
+        "upokojenie pleti",
+        "vyhladenie pleti"
+      ],
+      "key_ingredients": [
+        "ľubovník bodkovaný",
+        "zelený čaj",
+        "biely čaj",
+        "kyselina hyalurónová",
+        "vitamín C",
+        "niacínamid",
+        "med",
+        "mandle"
+      ]
+    },
+    {
+      "id": "vita-cura-startovaci-set",
+      "name": "Vita Cura® štartovací set",
+      "description": "Skúšobná súprava s piatimi prípravkami Vita Cura®.",
+      "price_eur": 76,
+      "product_url": "https://www.katedit.eu/eshop/vita-cura-startovaci-set",
+      "contains": [
+        "Čistiaci krém Triple Action (30 ml)",
+        "Obnovujúce tonikum (30 ml)",
+        "Obnovujúce sérum (10 ml)",
+        "Sérum Opti-Lift (5 ml)",
+        "Spevňujúci krém Triple Firming (15 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiaci krém Triple Action (30 ml)": "Dvakrát denne.",
+        "Obnovujúce tonikum (30 ml)": "Podľa potreby.",
+        "Obnovujúce sérum (10 ml)": "1–2 razy denne.",
+        "Sérum Opti-Lift (5 ml)": "Ráno.",
+        "Spevňujúci krém Triple Firming (15 ml)": "Dvakrát denne."
+      },
+      "skin_types": [
+        "zrelá",
+        "suchá"
+      ],
+      "benefits": [
+        "spevnenie pleti",
+        "zmiernenie viditeľnosti jemných vrások"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "morský biopeptid",
+        "extrakt z kvetov červenej ďateliny",
+        "palmitoyl pentapeptid-4"
+      ]
+    },
+    {
+      "id": "hydra-dew-pure-startovaci-set",
+      "name": "Hydra Dew Pure™ štartovací set",
+      "description": "Súprava piatich produktov z radu Hydra Dew Pure™.",
+      "price_eur": 72,
+      "product_url": "https://www.katedit.eu/eshop/hydra-dew-pure-startovaci-set",
+      "contains": [
+        "Jemný penivý čistiaci prípravok (50 ml)",
+        "Pleťová esencia v spreji (30 ml)",
+        "Hydratačný krém na tvár (15 ml)",
+        "Nočný krém (15 ml)",
+        "Krém na očné kontúry (2 ml)"
+      ],
+      "usage_frequency": {
+        "Jemný penivý čistiaci prípravok (50 ml)": "Ráno a večer.",
+        "Pleťová esencia v spreji (30 ml)": "Dvakrát denne alebo podľa potreby.",
+        "Hydratačný krém na tvár (15 ml)": "Ráno.",
+        "Nočný krém (15 ml)": "Večer.",
+        "Krém na očné kontúry (2 ml)": "Ráno a večer."
+      },
+      "skin_types": [
+        "suchá",
+        "dehydrovaná"
+      ],
+      "benefits": [
+        "hydratácia",
+        "obnovenie sviežeho vzhľadu pleti"
+      ],
+      "key_ingredients": [
+        "mastichová voda",
+        "olej zo semien kamélie japonskej",
+        "morské riasy"
+      ]
+    },
+    {
+      "id": "hydra-medic-startovaci-set",
+      "name": "Hydra Medic® štartovací set",
+      "description": "Súprava piatich produktov z radu Hydra Medic®.",
+      "price_eur": 65,
+      "product_url": "https://www.katedit.eu/eshop/hydra-medic-startovaci-set",
+      "contains": [
+        "Čistiaci prípravok Face Wash (60 ml)",
+        "Sťahujúce tonikum Astringent (60 ml)",
+        "Zmatňujúci hydratačný krém (15 ml)",
+        "Vysušujúci prípravok Clear Complexion Drying Lotion (7,5 ml)",
+        "Maska Sea Mud Perfecting Mask (30 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiaci prípravok Face Wash (60 ml)": "Ráno a večer.",
+        "Sťahujúce tonikum Astringent (60 ml)": "Ráno a večer.",
+        "Vysušujúci prípravok Clear Complexion Drying Lotion (7,5 ml)": "Večer, nechať pôsobiť cez noc a ráno zmyť.",
+        "Maska Sea Mud Perfecting Mask (30 ml)": "Dvakrát týždenne."
+      },
+      "skin_types": [
+        "zmiešaná",
+        "mastná",
+        "aknózna"
+      ],
+      "benefits": [
+        "čistenie pórov",
+        "zmatnenie pleti",
+        "udržanie hydratácie"
+      ],
+      "key_ingredients": [
+        "extrakt z vŕbovej kôry",
+        "morské bahno"
+      ]
+    },
+    {
+      "id": "hydra-blue-startovaci-set",
+      "name": "Hydra Blue® štartovací set",
+      "description": "Súprava piatich produktov z radu Hydra Blue®.",
+      "price_eur": 76,
+      "product_url": "https://www.katedit.eu/eshop/hydra-blue-startovaci-set",
+      "contains": [
+        "Čistiaca pena Sea Cleanse (50 ml)",
+        "Hydratačný sprej Algo Mist (29 ml)",
+        "Filtrát z rias C-Serum (10 ml)",
+        "Hydratačný krém Hydro-Complex PFS (Dry) (10 ml)",
+        "Očný krém Opti-Firm (5 ml)"
+      ],
+      "usage_frequency": {
+        "Čistiaca pena Sea Cleanse (50 ml)": "Dvakrát denne.",
+        "Hydratačný sprej Algo Mist (29 ml)": "Podľa potreby.",
+        "Filtrát z rias C-Serum (10 ml)": "Dvakrát denne.",
+        "Hydratačný krém Hydro-Complex PFS (Dry) (10 ml)": "Dvakrát denne.",
+        "Očný krém Opti-Firm (5 ml)": "Ráno a večer."
+      },
+      "skin_types": [
+        "všetky typy pleti",
+        "dehydrovaná"
+      ],
+      "benefits": [
+        "hydratácia",
+        "vyhladenie pleti",
+        "zjemnenie pleti",
+        "rozjasnenie pleti"
+      ],
+      "key_ingredients": [
+        "filtrát z morskej riasy Laminaria digitata"
+      ]
+    }
+  ],
+  "singles": [
+    {
+      "id": "hydra-refine-cistiaca-pena-na-problematicku-plet",
+      "name": "Hydra Refine® čistiaca pena na problematickú pleť",
+      "description": "Odličovacia a čistiaca pena bez mydla pre mastnú, zmiešanú alebo aknóznu pleť.",
+      "price_eur": 43,
+      "size": "150 ml",
+      "product_url": "https://www.katedit.eu/eshop/hydra-refine-cistiaca-pena-na-problematicku-plet",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "mastná",
+        "zmiešaná",
+        "aknózna"
+      ],
+      "benefits": [
+        "odstránenie make-upu a nečistôt",
+        "odstránenie prebytočného mazu",
+        "zmatnenie pleti"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "citrónová tráva",
+        "uhorka"
+      ]
+    },
+    {
+      "id": "mechanicky-peeling-s-medom-a-mandlami",
+      "name": "Mechanický peeling s medom a mandľami",
+      "description": "Zrnitý peeling pre zmiešanú pleť, ktorý sa dá použiť aj ako maska.",
+      "price_eur": 49,
+      "size": "125 ml / 150 g",
+      "product_url": "https://www.katedit.eu/eshop/mechanicky-peeling-s-medom-a-mandlami",
+      "usage_frequency": "2–3 razy týždenne.",
+      "skin_types": [
+        "zmiešaná",
+        "mastná",
+        "normálna pri potrebe dôkladnejšieho čistenia"
+      ],
+      "benefits": [
+        "odstránenie odumretých buniek",
+        "vyhladenie pleti",
+        "hĺbkové čistenie"
+      ],
+      "key_ingredients": [
+        "med",
+        "mleté mandľové jadrá",
+        "ovsené vločky"
+      ]
+    },
+    {
+      "id": "t-zone-balance-cistiace-mlieko-na-problematicku-plet",
+      "name": "T-Zone Balance čistiace mlieko na problematickú pleť",
+      "description": "Nekomedogénne odličovacie mlieko bez mydla pre zmiešanú a mastnú pleť.",
+      "price_eur": 39,
+      "size": "177 ml / 170 g",
+      "product_url": "https://www.katedit.eu/eshop/t-zone-balance-cistiace-mlieko-na-problematicku-plet",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "zmiešaná",
+        "mastná",
+        "aknózna"
+      ],
+      "benefits": [
+        "odstránenie make-upu a nečistôt",
+        "čistenie bez pocitu pnutia",
+        "hydratácia"
+      ],
+      "key_ingredients": [
+        "ľubovník bodkovaný",
+        "zelený čaj",
+        "biely čaj"
+      ]
+    },
+    {
+      "id": "t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c",
+      "name": "T-Zone Balance hydratačné sérum s kyselinou hyalurónovou a vitamínom C",
+      "description": "Sérum určené na hydratáciu pleti.",
+      "price_eur": 55,
+      "size": "30 ml",
+      "product_url": "https://www.katedit.eu/eshop/t-zone-balance-hydratacne-serum-s-kyselinou-hyaluronovou-a-vitaminom-c",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "normálna",
+        "zmiešaná",
+        "mastná",
+        "dehydrovaná",
+        "problematická"
+      ],
+      "benefits": [
+        "hydratácia",
+        "výživa pleti"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "niacínamid",
+        "kyselina hyalurónová",
+        "vitamín C"
+      ]
+    },
+    {
+      "id": "t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet",
+      "name": "T-Zone Balance ľahký hydratačný krém pre problematickú pleť",
+      "description": "Nekomedogénny krém na hydratáciu zmiešanej alebo mastnej pleti.",
+      "price_eur": 39,
+      "size": "60 ml / 59 g",
+      "product_url": "https://www.katedit.eu/eshop/t-zone-balance-lahky-hydratacny-krem-pre-problematicku-plet",
+      "usage_frequency": "Ráno a večer alebo podľa potreby.",
+      "skin_types": [
+        "zmiešaná",
+        "mastná",
+        "aknózna"
+      ],
+      "benefits": [
+        "hydratácia",
+        "upokojenie pleti",
+        "vyhladenie pleti",
+        "rozjasnenie pleti"
+      ],
+      "key_ingredients": [
+        "zelený čaj",
+        "biely čaj"
+      ]
+    },
+    {
+      "id": "t-zone-balance-pletova-voda-na-problematicku-plet",
+      "name": "T-Zone Balance pleťová voda na problematickú pleť",
+      "description": "Hydratačné tonikum bez alkoholu pre zmiešanú a mastnú pleť.",
+      "price_eur": 36,
+      "size": "177 ml",
+      "product_url": "https://www.katedit.eu/eshop/t-zone-balance-pletova-voda-na-problematicku-plet",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "zmiešaná",
+        "mastná",
+        "aknózna"
+      ],
+      "benefits": [
+        "tonizácia",
+        "upokojenie pleti",
+        "zjemnenie pleti"
+      ],
+      "key_ingredients": [
+        "ľubovník bodkovaný",
+        "zelený čaj",
+        "biely čaj"
+      ]
+    },
+    {
+      "id": "hydra-4-cistiaci-krem",
+      "name": "Hydra 4® čistiaci krém",
+      "description": "Krém na jemné čistenie a odličovanie bez vysušovania pleti.",
+      "price_eur": 45,
+      "product_url": "https://www.katedit.eu/eshop/hydra-4-cistiaci-krem",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "citlivá",
+        "podráždená",
+        "silne dehydrovaná"
+      ],
+      "benefits": [
+        "jemné čistenie",
+        "odlíčenie",
+        "udržanie hydratácie"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "olivový olej",
+        "levanduľový olej",
+        "kokosový olej",
+        "kyselina mliečna"
+      ]
+    },
+    {
+      "id": "hydra-4-hydratacny-denny-krem",
+      "name": "Hydra 4® hydratačný denný krém",
+      "description": "Denná hydratácia pre citlivú pleť v ľahkej krémovej forme.",
+      "price_eur": 45,
+      "product_url": "https://www.katedit.eu/eshop/hydra-4-hydratacny-denny-krem",
+      "usage_frequency": "Ráno.",
+      "skin_types": [
+        "citlivá",
+        "podráždená",
+        "veľmi suchá",
+        "silne dehydrovaná"
+      ],
+      "benefits": [
+        "hydratácia",
+        "obnova vzhľadu pleti"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "olivový olej",
+        "výťažky z avokádového oleja",
+        "vitamín E",
+        "retinylpalmitát",
+        "kyselina mliečna"
+      ]
+    },
+    {
+      "id": "red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom",
+      "name": "Red-Out® jemný hydratačný krém s extraktmi z morských rias a striebrom",
+      "description": "Krém na hydratáciu pleti so sklonom k začervenaniu. Obsahuje aj kyselinu hyalurónovú.",
+      "price_eur": 96,
+      "product_url": "https://www.katedit.eu/eshop/red-out-jemny-hydratacny-krem-s-extraktmi-z-morskych-rias-a-striebrom",
+      "usage_frequency": "Ráno alebo večer, prípadne ráno aj večer.",
+      "skin_types": [
+        "citlivá",
+        "podráždená",
+        "so sklonom k začervenaniu"
+      ],
+      "benefits": [
+        "hydratácia",
+        "upokojenie pleti",
+        "obmedzenie straty vody",
+        "podpora kožnej bariéry"
+      ],
+      "key_ingredients": [
+        "morské riasy",
+        "mikrostriebro",
+        "kyselina hyalurónová",
+        "rutín",
+        "šalvia",
+        "olivový olej"
+      ]
+    },
+    {
+      "id": "red-out-serum",
+      "name": "Red-Out® sérum",
+      "description": "Sérum určené na upokojenie pleti so začervenaním alebo podráždením.",
+      "price_eur": 91,
+      "product_url": "https://www.katedit.eu/eshop/red-out-serum",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "citlivá",
+        "začervenaná",
+        "ekzematická"
+      ],
+      "benefits": [
+        "hydratácia",
+        "dočasné zmiernenie viditeľného začervenania a suchosti"
+      ],
+      "key_ingredients": [
+        "morská riasa Laminaria digitata",
+        "striebro"
+      ]
+    },
+    {
+      "id": "opti-firm-krem-na-ocne-kontury",
+      "name": "Opti-Firm® krém na očné kontúry",
+      "description": "Hydratačná starostlivosť o očné okolie pre všetky typy pleti. Súčasťou balenia je masážna guľôčka.",
+      "price_eur": 78,
+      "size": "15 ml / 15 g",
+      "product_url": "https://www.katedit.eu/eshop/opti-firm-krem-na-ocne-kontury",
+      "usage_frequency": "Ráno a večer.",
+      "skin_types": [
+        "všetky typy pleti"
+      ],
+      "benefits": [
+        "hydratácia očného okolia",
+        "osvieženie očného okolia",
+        "upokojenie očného okolia"
+      ],
+      "key_ingredients": [
+        "bambucké maslo",
+        "včelí vosk",
+        "kyselina hyalurónová",
+        "aloe",
+        "uhorka",
+        "harmanček",
+        "vitamín E"
+      ]
+    },
+    {
+      "id": "triple-action-lift-peptidove-serum",
+      "name": "Triple Action Lift peptidové sérum",
+      "description": "Hydratačné a spevňujúce sérum so štyrmi peptidmi a extraktmi z rastliny Mirabilis jalapa a morskej riasy Laminaria digitata.",
+      "price_eur": 130,
+      "size": "30 ml",
+      "product_url": "https://www.katedit.eu/eshop/triple-action-lift-peptidove-serum",
+      "skin_types": [],
+      "benefits": [
+        "hydratácia",
+        "spevnenie pleti",
+        "zmiernenie viditeľnosti mimických vrások",
+        "upokojenie začervenania"
+      ],
+      "key_ingredients": [
+        "acetyl hexapeptid-8",
+        "palmitoyl tripeptid-5",
+        "palmitoyl tripeptid-1",
+        "palmitoyl tetrapeptid-7",
+        "extrakt z Mirabilis jalapa",
+        "morská riasa Laminaria digitata"
+      ]
+    }
+  ]
+}
