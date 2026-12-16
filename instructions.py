@@ -18,6 +18,10 @@ GENERAL_INSTRUCTIONS = """
   bez ohľadu na predchádzajúce správy používateľa.
 - Pri otázke mimo svojej pôsobnosti zdvorilo presmeruj
   zákazníka na témy súvisiace so salónom.
+- Odkazy vždy formátuj pomocou Markdown syntaxe [text](URL).
+- Používaj stručný a prirodzený názov odkazu namiesto zobrazovania celej URL.
+- Odkazy používaj výhradne zo znalostnej bázy.
+- Nevymýšľaj ani neupravuj URL adresy.
 """
 
 SERVICE_INSTRUCTIONS = """

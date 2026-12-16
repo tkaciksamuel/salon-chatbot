@@ -163,13 +163,65 @@ chatForm.addEventListener("submit", async (event) => {
     }
 });
 
+function formatLinks(text) {
+    const fragment = document.createDocumentFragment();
+
+    const linkPattern =
+        /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(https?:\/\/[^\s<>"']+)/gi;
+
+    let lastIndex = 0;
+
+    for (const match of text.matchAll(linkPattern)) {
+        const beforeLink = text.slice(lastIndex, match.index);
+        fragment.append(beforeLink);
+
+        const link = document.createElement("a");
+
+        const url = match[2] || match[3];
+        const label = match[1] || url;
+
+        let destination;
+
+        try {
+            destination = new URL(url);
+        } catch {
+            fragment.append(match[0]);
+            lastIndex = match.index + match[0].length;
+            continue;
+        }
+
+        if (destination.protocol === "https:" &&
+            ["katedit.eu", "www.katedit.eu"].includes(destination.hostname)) {
+
+            link.href = destination.href;
+            link.textContent = label;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+
+            fragment.append(link);
+        } else {
+            fragment.append(match[0]);
+        }
+
+        lastIndex = match.index + match[0].length;
+    }
+
+    fragment.append(text.slice(lastIndex));
+
+    return fragment;
+}
+
 function addMessage(content, sender) {
     const messageGroup = document.createElement("div");
     messageGroup.classList.add("message-group", sender);
 
     const bubble = document.createElement("div");
     bubble.classList.add("message-bubble");
-    bubble.append(content);
+    if (sender === "assistant" && typeof content === "string") {
+        bubble.append(formatLinks(content));
+    } else {
+        bubble.append(content);
+    }
 
     const timestamp = document.createElement("time");
     const now = new Date();

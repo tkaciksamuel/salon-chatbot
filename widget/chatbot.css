@@ -94,8 +94,15 @@
 }
 
 #chat-messages a {
-    color: inherit;
+    color: #896345;
+    font-weight: 500;
     text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+
+#chat-messages a:hover {
+    color: #1b1b1b;
 }
 
 #chat-form {
