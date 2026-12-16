@@ -29,13 +29,16 @@ instructions = (
     f"{salon_data}"
 )
 
-chat_client = OpenAIChatClient(
-    client=client,
-    model="gpt-6-luna",
-    instructions=instructions
-)
+def create_chat_client() -> OpenAIChatClient:
+    return OpenAIChatClient(
+        client=client,
+        model="gpt-6-luna",
+        instructions=instructions
+    )
 
 def main() -> None:
+    chat_client = create_chat_client()
+
     print("Kat Edit: Dobrý deň! Napíšte /exit na ukončenie.")
 
     while True:

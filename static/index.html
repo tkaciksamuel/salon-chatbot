@@ -3,49 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="/widget/chatbot.css">
     <title>Salon chat demo</title>
-    <style>
-        .demo-header {
-            display: flex;
-            justify-content: flex-end;
-            align-items: center;
-            padding: 12px 16px;
-        }
-        .basket-button {
-            display: inline-block;
-            padding: 10px 16px;
-            border-radius: 999px;
-            background: #1b1b1b;
-            color: #faf7f4;
-            text-decoration: none;
-        }
-    </style>
 </head>
 <body>
-    <header class="demo-header">
-        <a class="basket-button" href="/kosik">Košík</a>
-    </header>
-    <div id="chat-widget">
-        <section id="chat-window" aria-labelledby="chat-title" hidden>
-            <h2 id="chat-title">Kat Edit</h2>
-
-            <div id="chat-messages" role="log" aria-label="Spravy">
-                <p>Dobry den! Ako vam mozem dnes pomoct ?</p>
-            </div>
-
-            <form id="chat-form">
-                <input id="chat-input" type="text"
-                       placeholder="Napiste spravu..."
-                       aria-label="Sprava" required>
-                <button type="submit">Odoslat</button>
-            </form>
-        </section>
-        <button id="chat-toggle" type="button"
-                aria-controls="chat-window" aria-expanded="false">
-            Chat
-        </button>
-    </div>
-    <script src="/widget/chatbot.js"></script>
+    <script src="/widget/chatbot.js" defer></script>
 </body>
 </html>

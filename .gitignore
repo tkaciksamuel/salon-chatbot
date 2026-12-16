@@ -3,3 +3,7 @@ venv/
 __pycache__/
 .idea/
 .env
+
+# SQLite conversation history
+chat_history.db
+chat_history.db-*
